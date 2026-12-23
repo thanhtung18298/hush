@@ -4,7 +4,7 @@ A small music puzzle game for the browser. The house will not be quiet, and you 
 
 **Play: https://thanhtung18298.github.io/hush/** (turn the sound on)
 
-- Eight nights, about 10 to 15 minutes.
+- Eight nights.
 - Mouse, touch or keyboard. Number keys choose a noise and arrow keys move it. On the last night, arrow keys choose a star and Enter hums it.
 - One HTML file. No tracking, and no requests to any server after it loads. Your progress is saved only in your browser.
 - Every sound is synthesised by the page while you play.
